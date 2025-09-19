@@ -1,0 +1,63 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Test Utilisateurs{% endblock %}
+
+{% block body %}
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white text-center">
+                    <h1 class="card-title mb-0">
+                        <i class="fas fa-users"></i> Test de Gestion des Utilisateurs
+                    </h1>
+                </div>
+                <div class="card-body text-center">
+                    <p class="lead mb-4">
+                        Cette application vous permet de saisir et afficher 5 utilisateurs maximum.
+                    </p>
+                    
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <div class="card border-primary">
+                                <div class="card-body">
+                                    <h5 class="card-title">
+                                        <i class="fas fa-list"></i> Voir les utilisateurs
+                                    </h5>
+                                    <p class="card-text">Consultez la liste des utilisateurs déjà enregistrés.</p>
+                                    <a href="{{ path('app_users') }}" class="btn btn-primary">
+                                        <i class="fas fa-eye"></i> Lister les utilisateurs
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6 mb-3">
+                            <div class="card border-success">
+                                <div class="card-body">
+                                    <h5 class="card-title">
+                                        <i class="fas fa-user-plus"></i> Ajouter un utilisateur
+                                    </h5>
+                                    <p class="card-text">Ajoutez un nouvel utilisateur à votre liste.</p>
+                                    <a href="{{ path('app_user_new') }}" class="btn btn-success">
+                                        <i class="fas fa-plus"></i> Nouvel utilisateur
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <h5>Instructions :</h5>
+                        <ul class="list-unstyled">
+                            <li><i class="fas fa-check text-success"></i> Saisissez les informations d'un utilisateur (prénom, nom, email, téléphone)</li>
+                            <li><i class="fas fa-check text-success"></i> Consultez la liste des utilisateurs enregistrés</li>
+                            <li><i class="fas fa-check text-success"></i> Supprimez des utilisateurs si nécessaire</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
